@@ -1,37 +1,58 @@
 class Solution {
 public:
     vector<int> spiralOrder(vector<vector<int>>& matrix) {
-        vector<int>ans;
-        int top=0 ,left=0;
-        int right = matrix[0].size() - 1; 
-        int bottom= (matrix.size())-1;
-        while(left<=right && top<=bottom){
-            for(int i=left;i<=right;i++){
-                ans.push_back(matrix[top][i]);
-            }
-            if(matrix.size()>=1){
-            top++;
+        int n = matrix.size();
+        int m = matrix[0].size();
 
-            for(int j=top;j<=bottom;j++){
-               ans.push_back( matrix[j][right]);
-            }}
+        int total_size = m * n;
 
-            right--;
-            if(top<=bottom){
-            for(int l=right;l>=left;l--){
-               ans.push_back( matrix[bottom][l]);
+        int rowstart = 0;
+        int rowend = n - 1;
+        int colstart = 0;
+        int colend = m - 1;
+
+        int count = 0;
+        vector<int> ans;
+
+        while (count < total_size) {
+
+            // 1. Left to right
+            for (int i = colstart; i <= colend; i++) {
+                ans.push_back(matrix[rowstart][i]);
+                count+=1;
             }
-            bottom--;
+            rowstart++;
+
+            if (count == total_size) break;
+
+            // 2. Top to bottom
+            for (int i = rowstart; i <= rowend; i++) {
+                ans.push_back(matrix[i][colend]);
+                count++;
             }
-          if(left <= right) {
-        for(int l=bottom;l>=top;l--){
-               ans.push_back( matrix[l][left]);                //condition will be applied whenever the -- will happen inside the flr loop trick to remember this
+            colend--;
+
+            if (count == total_size) break;
+
+            // 3. Right to left
+            for (int i = colend; i >= colstart; i--) {
+                ans.push_back(matrix[rowend][i]);
+                count++;
             }
-            left++;
-          }
-        
-          }
-    return ans; 
-}  
-    
+            rowend--;
+
+            if (count == total_size) break;
+
+            // 4. Bottom to top
+            for (int i = rowend; i >= rowstart; i--) {
+                ans.push_back(matrix[i][colstart]);
+                count++;
+            }
+            colstart++;
+
+            if (count == total_size) break;
+        }
+
+        return ans;
+    }
 };
