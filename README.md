@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/shivamgoode/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/shivamgoode/DSA/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/shivamgoode/DSA/tree/master/0035-search-insert-position) |
+| [0054-spiral-matrix](https://github.com/shivamgoode/DSA/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/shivamgoode/DSA/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/shivamgoode/DSA/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/shivamgoode/DSA/tree/master/0090-subsets-ii) |
@@ -157,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/shivamgoode/DSA/tree/master/0043-multiply-strings) |
+| [0054-spiral-matrix](https://github.com/shivamgoode/DSA/tree/master/0054-spiral-matrix) |
 | [0067-add-binary](https://github.com/shivamgoode/DSA/tree/master/0067-add-binary) |
 ## Memoization
 |  |
@@ -170,4 +172,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0724-find-pivot-index](https://github.com/shivamgoode/DSA/tree/master/0724-find-pivot-index) |
+## Matrix
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/shivamgoode/DSA/tree/master/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
